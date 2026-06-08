@@ -1,0 +1,28 @@
+{
+  "name": "phone-bridge-server",
+  "version": "1.0.0",
+  "description": "Phone ↔ DigitalOcean bridge server",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start":   "node server/index.js",
+    "dev":     "nodemon server/index.js",
+    "pm2":     "pm2 start server/index.js --name phone-bridge --restart-delay 3000",
+    "pm2:log": "pm2 logs phone-bridge"
+  },
+  "dependencies": {
+    "axios":              "^1.7.2",
+    "cors":               "^2.8.5",
+    "express":            "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet":             "^7.1.0",
+    "morgan":             "^1.10.0",
+    "multer":             "^1.4.5-lts.1",
+    "uuid":               "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
